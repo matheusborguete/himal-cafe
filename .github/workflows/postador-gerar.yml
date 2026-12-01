@@ -3,10 +3,7 @@
 name: "Postador: gerar post"
 
 on:
-  schedule:
-    # 10h40 UTC = 7h40 em Brasília. O GitHub costuma atrasar os agendamentos
-    # de 10 a 30 minutos, então o rascunho chega por volta das 8h.
-    - cron: "40 10 * * *"
+  # Agendamento (cron) removido em 01/12/2026: só roda pelo botão "Run workflow".
   workflow_dispatch:        # botão "Run workflow" para rodar na hora
 
 permissions:
